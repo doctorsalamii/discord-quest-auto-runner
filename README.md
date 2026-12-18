@@ -164,3 +164,6 @@ MIT — use, modify, share.
 
 - **Code**: written by **GLM** — an AI assistant (ZCode, model by Z.ai) — at the request of, and iterated with, the repo owner. Commits authored by it appear in the history as `GLM (ZCode AI)`.
 - **Idea, testing on real hardware, setup & publication**: [@doctorsalamii](https://github.com/doctorsalamii).
+- **Inspiration**: The idea was inspired by [xGustavvo’s gist](https://gist.github.com/xGustavvo/1ee7bf9ec34705ed32e548e46d49e7e3). Similarities in approach or code may be present.
+
+
